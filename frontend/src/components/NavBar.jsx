@@ -10,12 +10,12 @@ const NavBar = () => {
         <span className="text-4xl text-fuchsia-800">N</span>
         otes
       </div>
-      <div className="text-white pr-10 pt-1">
+      <div className="text-white pr-6 pt-1">
         <NavLink
-          className="bg-green-500 p-3 rounded-3xl text-black text-xl font-extrabold"
           to="/create"
+          className="bg-green-500 px-3 py-1 text-sm sm:px-4 sm:py-2 sm:text-base lg:px-6 lg:py-3 lg:text-lg rounded-3xl text-black font-extrabold transition-all hover:bg-green-600 shadow-md"
         >
-          Add Notes
+          ➕ Add Notes
         </NavLink>
       </div>
     </>
