@@ -1,13 +1,14 @@
 import axios from "axios";
 import toast from "react-hot-toast";
 import { NavLink } from "react-router-dom";
+import api from "../lib/axios";
 
 const NoteCard = ({ note, key, setNotes }) => {
   const handleDelete = async (e, id) => {
     e.preventDefault();
     if (!window.confirm("Are you sure you want to delete this notes?")) return;
     try {
-      await axios.delete(`http://localhost:5001/api/notes/${id}`);
+      await api.delete(`/notes/${id}`);
       setNotes((prev)=>prev.filter((note)=> note._id !== id))
       toast.success("Note is Deleted Successfully");
     } catch (error) {

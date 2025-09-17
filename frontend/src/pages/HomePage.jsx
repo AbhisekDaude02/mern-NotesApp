@@ -15,7 +15,7 @@ const HomePage = () => {
 
   const fetchNotes = async () => {
     try {
-      const res = await axios.get("http://localhost:5001/api/notes");
+      const res = await api.get("/notes");
       setNotes(res.data);
       setIsRatelimiting(false);
       console.log(res.data);
